@@ -1,437 +1,95 @@
-<!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
-
+<!doctype html>
+<html lang="en-IN">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>EDUOSYNAPSE INFOTECH | 80% Practical STEM & IoT Education</title>
-    <meta name="description" content="Hands-on IoT, Robotics and STEM education for ages 4-16. Bootcamps, after-school programs, teacher training, WomEnpower and electronics projects from Eduosynapse Infotech, Hyderabad.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IoT workshops, robotics classes and engineering projects in Hyderabad | Eduosynapse</title>
+<meta name="description" content="At Eduosynapse, students build circuits, program robots and test their designs in school workshops, online classes and final-year projects.">
+<link rel="stylesheet" href="assets/css/workshop.css">
 
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        brand: {
-                            blue: '#0284C7',
-                            cyan: '#06B6D4',
-                            dark: '#0F172A',
-                            light: '#F8FAFC'
-                        }
-                    }
-                }
-            }
-        }
-    </script>
-    <link rel="stylesheet" href="assets/css/global.css">
-    <script src="https://unpkg.com/lucide@latest"></script>
-
-<style>
-  .js .reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
-  .js .reveal.in{opacity:1;transform:none}
-  @keyframes floaty{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-14px) rotate(4deg)}}
-  @keyframes spin-slow{to{transform:rotate(360deg)}}
-  @keyframes spin-rev{to{transform:rotate(-360deg)}}
-  @keyframes marquee{to{transform:translateX(-50%)}}
-  @keyframes pulse-ring{0%{transform:scale(.9);opacity:.6}100%{transform:scale(1.5);opacity:0}}
-  .floaty{animation:floaty 6s ease-in-out infinite}
-  .spin-slow{animation:spin-slow 28s linear infinite}
-  .spin-rev{animation:spin-rev 20s linear infinite}
-  .marquee-track{animation:marquee 30s linear infinite;width:max-content}
-  .dots{background-image:radial-gradient(rgba(255,255,255,.28) 1.5px,transparent 1.5px);background-size:22px 22px}
-  .tilt{transition:transform .35s ease,box-shadow .35s ease}
-  .tilt:hover{transform:translateY(-6px) rotate(-.6deg)}
-  .outline-num{-webkit-text-stroke:2px currentColor;color:transparent}
-  .tab-btn[aria-selected="true"]{background:linear-gradient(90deg,#0284C7,#06B6D4);color:#fff;border-color:transparent;box-shadow:0 8px 20px -8px rgba(2,132,199,.6)}
-  .panel[hidden]{display:none}
-  .spy.active{background:#0F172A;color:#fff;border-color:#0F172A}
-  @media (prefers-reduced-motion:reduce){
-    .floaty,.spin-slow,.spin-rev,.marquee-track{animation:none}
-    .js .reveal{opacity:1;transform:none;transition:none}
-  }
-</style>
-<script>document.documentElement.classList.add('js')</script>
 </head>
+<body>
+<header>
+<a class="brand" href="index.html"><img src="assets/images/logo_only.png" alt="">Eduosynapse</a>
+<nav aria-label="Main"><a href="index.html" aria-current="page">Home</a>
+<a href="courses.html">Programs</a>
+<a href="services.html">Services</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+<main>
+<div class="meta wrap"><span>Electronics / IoT / Robotics</span><span>Hyderabad, India</span></div>
+<div class="home wrap" id="identity"><div class="intro">
+<div class="tag">Workshops and project mentorship</div>
+<h1>Electronics and <em>robotics classes</em></h1>
+<p>At Eduosynapse, students build circuits, program robots and test their designs in school workshops, online classes and final-year projects.</p>
+<div class="links"><a href="services.html#bootcamps">Schools</a><a href="courses.html#programs">Parents</a><a href="services.html#mentorship">Engineering students</a></div>
+</div>
 
-<body
-    class="bg-brand-light text-brand-dark antialiased selection:bg-brand-cyan selection:text-white relative flex flex-col min-h-screen">
+<div class="demo">
+<small>Parking sensor simulation</small>
+<svg viewBox="0 0 420 172" aria-hidden="true" id="circuit">
+<g stroke="#102f55" stroke-width="2.5" fill="#ffffff">
+<path d="M13 132H406M51 88V54H28V35" fill="none" class="wire"/>
+<circle cx="28" cy="25" r="12" fill="#607893" class="light"/>
+<rect x="30" y="82" width="37" height="50" rx="4"/>
+<path d="M68 94h8v25h-8M86 98q6 8 0 16M94 92q11 14 0 28" fill="none"/>
+<g id="car" transform="translate(206 0)">
+<path d="M0 117v-13q0-10 12-12l22-4 19-24h48l24 25 13 5v23Z"/>
+<path d="M46 88l12-16h16v16zm37 0V72h15l15 16Z" fill="#102f55"/>
+<circle cx="28" cy="117" r="15"/><circle cx="111" cy="117" r="15"/>
+<circle cx="28" cy="117" r="6" fill="#102f55"/><circle cx="111" cy="117" r="6" fill="#102f55"/>
+</g></g></svg>
+<label for="distance">Move the car <output id="reading" for="distance">60 cm</output></label>
+<input id="distance" type="range" min="5" max="100" value="60">
+<div id="warning" role="status">Warning light off</div><p>Move the car within 20 cm to turn on the light.</p>
+<noscript>Enable JavaScript to try the simulation.</noscript>
+</div></div>
+<div class="band"><div class="wrap"><section class="split" id="programs">
+<div><small>01 / Inside a workshop</small>
+<h2>A parking sensor</h2></div><div>
+<p>The sensor measures how long a sound wave takes to bounce back. A shorter time means the car is closer.</p>
+<p>In class, students wire an ultrasonic sensor to a board, write the rule that switches on the light and test it at different distances.</p>
+<a href="courses.html#curriculum" class="more">See projects by class</a></div>
+</section>
+<script>
+const distance = document.querySelector('#distance');
+function updateSensor() {
+  const cm = distance.valueAsNumber;
+  const near = cm <= 20;
+  document.querySelector('#car').setAttribute('transform', 'translate(' + (110 + cm * 1.6) + ' 0)');
+  document.querySelector('#circuit').classList.toggle('lit', near);
+  document.querySelector('#reading').value = cm + ' cm';
+  document.querySelector('#warning').textContent = near ? 'Warning light on' : 'Warning light off';
+}
+distance.addEventListener('input', updateSensor);
+updateSensor();
+</script></div></div>
+<div class="wrap" id="services"><section class="row" id="schools">
+<div><small>02 / Schools</small><h2>Workshops at your school</h2></div>
+<div><p>Choose a one-day workshop, a week-long camp or a full academic year. We bring the kits and run the session. Teachers can also practise leading the activities.</p><a class="more" href="services.html#bootcamps">Plan a workshop</a></div>
+</section>
+<section class="row" id="parents">
+<div><small>03 / Parents</small><h2>Classes for ages 4–16</h2></div>
+<div><p>Start with a short electronics workshop, join a weekly class or build at home with an instructor online.</p><a class="more" href="courses.html#programs">Compare programs</a></div>
+</section>
+<section class="row" id="students">
+<div><small>04 / Engineering students</small><h2>Final-year projects</h2></div>
+<div><p>Work with a mentor on your own IoT or robotics project. Paid sessions are available online and at our Bollarum office, individually or with your team.</p><a class="more" href="services.html#mentorship">How mentorship works</a></div>
+</section>
+</div><section class="wrap" id="testimonialSlider"><small>05 / Hyderabad</small><h2>School projects</h2><div class="pair"><article><h3>Geeta High School</h3><p>Temple Alwal</p><blockquote>“Successfully completed a 4-Day Immersive IoT Bootcamp, transitioning 45 students into active technology creators using Arduino and practical hardware kits.”</blockquote><strong>100+ students trained · 15 team kits</strong></article><article><h3>Prize High School</h3><p>Yapral</p><blockquote>“Integrated the Synapse Robotics &amp; IoT Hub module into our Class VI&ndash;X STEM curriculum. Students built real-world smart automation prototypes for our annual science expo.”</blockquote><strong>350+ students trained · 20 custom kits</strong></article></div></section><div class="band"><div class="wrap"><div id="enquire"><h2>Planning a workshop or project?</h2><a class="action" href="contact.html">Contact the team</a></div></div></div>
 
-    <!-- Interactive Background Canvas (Locked Viewport Fixed Background) -->
-    <canvas id="neuralCanvas"></canvas>
+</main>
+<footer><div class="wrap">
+<div class="foot"><strong>Eduosynapse Infotech Private Limited</strong>
+<div><a href="mailto:contact@eduosynapse.com">contact@eduosynapse.com</a>
+<a href="tel:+919088851115">+91 90888 51115</a></div></div>
+<p>Plot No. 27 &amp; 28, Sri Sai Surya Enclave, Ice Factory Road, Bollarum, Kompally, Hyderabad, Telangana</p>
+<a href="https://www.linkedin.com/company/eduosynapse">LinkedIn</a>
+<a href="https://www.instagram.com/eduosynapse/">Instagram</a>
+<a href="https://www.youtube.com/@eduosynapse">YouTube</a>
+</div></footer>
 
-    <!-- Header / Navbar -->
-    <header class="fixed top-0 left-0 w-full z-50 glass-card border-b border-slate-200/50 bg-white/80 backdrop-blur-md">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
-            <a href="index.html" class="flex items-center space-x-3">
-                <div class="w-10 h-10 rounded-lg flex items-center justify-center">
-                    <img src="./assets/images/logo_nobg.png" alt="Eduosynapse Infotech Logo"
-                        class="w-full h-full object-contain" />
-                </div>
-                <div>
-                    <span class="text-xl font-bold tracking-wider text-slate-900">EDUOSYNAPSE</span>
-                    <span class="block text-[10px] tracking-widest text-brand-blue font-mono uppercase">Infotech Pvt Ltd</span>
-                </div>
-            </a>
-
-            <!-- Mobile Hamburger Menu Button -->
-            <button class="hamburger md:hidden" id="hamburger-menu" aria-label="Toggle navigation">
-                <span class="bar"></span>
-                <span class="bar"></span>
-                <span class="bar"></span>
-            </button>
-
-            <ul id="nav-links" class="nav-links md:flex items-center space-x-8 text-sm font-medium text-slate-600">
-                <li><a href="index.html" class="text-brand-blue font-semibold">Home</a></li>
-                <li><a href="services.html" class="hover:text-brand-blue transition-colors">Services</a></li>
-                <li><a href="courses.html" class="hover:text-brand-blue transition-colors">Courses & Showcase</a></li>
-                <li><a href="about.html" class="hover:text-brand-blue transition-colors">About Us</a></li>
-                <li><a href="contact.html"
-                        class="px-5 py-2.5 rounded-xl bg-brand-blue text-white font-semibold hover:bg-slate-900 transition-all shadow-md shadow-brand-blue/20 inline-block">Contact Us</a></li>
-            </ul>
-        </div>
-    </header>
-
-    <main class="flex-grow pt-20 relative z-10">
-
-        <!-- ============ HERO ============ -->
-        <section class="relative overflow-hidden">
-            <div class="absolute -top-24 -left-24 w-96 h-96 rounded-full bg-brand-cyan/20 blur-3xl"></div>
-            <div class="absolute top-20 right-0 w-96 h-96 rounded-full bg-brand-blue/20 blur-3xl"></div>
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24 grid lg:grid-cols-2 gap-12 items-center relative">
-                <div>
-                    <div class="inline-flex items-center space-x-2 px-3.5 py-1.5 rounded-full bg-cyan-50 border border-cyan-200 text-brand-blue text-xs font-semibold uppercase tracking-wider mb-6">
-                        <i data-lucide="cpu" class="w-4 h-4 text-brand-cyan"></i>
-                        <span>HQ in Hyderabad</span> <span>&bull; Expansion Across India &amp; Overseas</span>
-                    </div>
-                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-slate-900 leading-[1.05] mb-6">
-                        Bridging Curiosities to
-                        <span class="bg-gradient-to-r from-brand-blue to-brand-cyan bg-clip-text text-transparent">Cutting-Edge Innovation</span>
-                    </h1>
-                    <p class="text-lg md:text-xl text-slate-600 max-w-xl leading-relaxed font-light mb-8">
-                        Empowering young minds with hands-on mastery in IoT, Robotics, AI, and Next-Gen Technologies through practical custom kits and real-world projects.
-                    </p>
-                    <div class="flex flex-wrap gap-3">
-                        <a href="contact.html" class="inline-flex items-center space-x-2 px-7 py-3.5 rounded-xl bg-brand-blue text-white font-bold hover:bg-slate-900 transition-all shadow-lg shadow-brand-blue/25">
-                            <span>Book School Workshop</span><i data-lucide="arrow-right" class="w-4 h-4"></i>
-                        </a>
-                        <a href="courses.html" class="inline-flex items-center space-x-2 px-7 py-3.5 rounded-xl bg-white border border-slate-300 text-slate-700 font-bold hover:border-brand-cyan hover:text-brand-blue transition-all">
-                            <span>Explore Programs</span>
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Hero visual -->
-                <div class="relative h-[360px] sm:h-[440px] flex items-center justify-center" aria-hidden="true">
-                    <div class="absolute w-72 h-72 sm:w-96 sm:h-96 rounded-full border-2 border-dashed border-brand-cyan/40 spin-slow"></div>
-                    <div class="absolute w-52 h-52 sm:w-72 sm:h-72 rounded-full border-2 border-dashed border-brand-blue/30 spin-rev"></div>
-                    <div class="relative w-40 h-40 sm:w-52 sm:h-52 rounded-[2.5rem] bg-gradient-to-br from-brand-cyan to-brand-blue shadow-2xl shadow-brand-blue/40 flex items-center justify-center floaty">
-                        <div class="absolute inset-0 rounded-[2.5rem] dots"></div>
-                        <i data-lucide="bot" class="w-20 h-20 sm:w-24 sm:h-24 text-white relative"></i>
-                    </div>
-                    <div class="absolute top-6 left-2 sm:left-10 floaty px-3 py-2 rounded-2xl bg-white shadow-xl border border-slate-100 flex items-center space-x-2" style="animation-delay:-1s">
-                        <i data-lucide="wifi" class="w-4 h-4 text-brand-blue"></i><span class="text-xs font-semibold text-slate-700">IoT</span></div>
-                    <div class="absolute top-16 right-0 sm:right-6 floaty px-3 py-2 rounded-2xl bg-white shadow-xl border border-slate-100 flex items-center space-x-2" style="animation-delay:-3s">
-                        <i data-lucide="bot" class="w-4 h-4 text-emerald-500"></i><span class="text-xs font-semibold text-slate-700">Robotics</span></div>
-                    <div class="absolute bottom-16 left-0 sm:left-6 floaty px-3 py-2 rounded-2xl bg-white shadow-xl border border-slate-100 flex items-center space-x-2" style="animation-delay:-2s">
-                        <i data-lucide="brain-circuit" class="w-4 h-4 text-violet-500"></i><span class="text-xs font-semibold text-slate-700">AI</span></div>
-                    <div class="absolute bottom-6 right-4 sm:right-12 floaty px-3 py-2 rounded-2xl bg-white shadow-xl border border-slate-100 flex items-center space-x-2" style="animation-delay:-4s">
-                        <i data-lucide="rocket" class="w-4 h-4 text-amber-500"></i><span class="text-xs font-semibold text-slate-700">Innovation</span></div>
-                </div>
-            </div>
-
-            <!-- Ticker -->
-            <div class="bg-slate-900 text-cyan-200 py-3 overflow-hidden border-y border-slate-800" aria-hidden="true">
-                <div class="marquee-track flex space-x-10 text-sm font-mono uppercase tracking-widest whitespace-nowrap">
-                    <span>IoT</span><span class="text-brand-cyan">&#9670;</span><span>Robotics</span><span class="text-brand-cyan">&#9670;</span><span>AI</span><span class="text-brand-cyan">&#9670;</span><span>Sensors</span><span class="text-brand-cyan">&#9670;</span><span>Edge AI</span><span class="text-brand-cyan">&#9670;</span><span>Bootcamps</span><span class="text-brand-cyan">&#9670;</span><span>Teacher Training</span><span class="text-brand-cyan">&#9670;</span><span>WomEnpower</span><span class="text-brand-cyan">&#9670;</span><span>Science Expo</span><span class="text-brand-cyan">&#9670;</span><span>IoT</span><span class="text-brand-cyan">&#9670;</span><span>Robotics</span><span class="text-brand-cyan">&#9670;</span><span>AI</span><span class="text-brand-cyan">&#9670;</span><span>Sensors</span><span class="text-brand-cyan">&#9670;</span><span>Edge AI</span><span class="text-brand-cyan">&#9670;</span><span>Bootcamps</span><span class="text-brand-cyan">&#9670;</span><span>Teacher Training</span><span class="text-brand-cyan">&#9670;</span><span>WomEnpower</span><span class="text-brand-cyan">&#9670;</span><span>Science Expo</span><span class="text-brand-cyan">&#9670;</span>
-                </div>
-            </div>
-        </section>
-
-        <!-- ============ WHY / STATS ============ -->
-        <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16">
-            <div class="grid grid-cols-2 lg:grid-cols-4 gap-5">
-                <div class="reveal glass-card p-6 rounded-2xl glass-card-hover transition text-center">
-                    <div class="w-11 h-11 mx-auto rounded-xl bg-gradient-to-br from-brand-cyan to-brand-blue flex items-center justify-center text-white mb-3 shadow-md"><i data-lucide="hammer" class="w-5 h-5"></i></div>
-                    <div class="text-2xl font-extrabold text-brand-blue mb-1">80% / 20%</div>
-                    <div class="text-sm text-slate-600 font-medium">Practical execution vs. theory</div>
-                </div>
-                <div class="reveal glass-card p-6 rounded-2xl glass-card-hover transition text-center">
-                    <div class="w-11 h-11 mx-auto rounded-xl bg-gradient-to-br from-brand-cyan to-brand-blue flex items-center justify-center text-white mb-3 shadow-md"><i data-lucide="users" class="w-5 h-5"></i></div>
-                    <div class="text-2xl font-extrabold text-brand-blue mb-1">Ages 4-16</div>
-                    <div class="text-sm text-slate-600 font-medium">Programs for every stage</div>
-                </div>
-                <div class="reveal glass-card p-6 rounded-2xl glass-card-hover transition text-center">
-                    <div class="w-11 h-11 mx-auto rounded-xl bg-gradient-to-br from-brand-cyan to-brand-blue flex items-center justify-center text-white mb-3 shadow-md"><i data-lucide="layers" class="w-5 h-5"></i></div>
-                    <div class="text-2xl font-extrabold text-brand-blue mb-1">6 Programs</div>
-                    <div class="text-sm text-slate-600 font-medium">From one-day to a full year</div>
-                </div>
-                <div class="reveal glass-card p-6 rounded-2xl glass-card-hover transition text-center">
-                    <div class="w-11 h-11 mx-auto rounded-xl bg-gradient-to-br from-brand-cyan to-brand-blue flex items-center justify-center text-white mb-3 shadow-md"><i data-lucide="shield-check" class="w-5 h-5"></i></div>
-                    <div class="text-2xl font-extrabold text-brand-blue mb-1">100% Tested</div>
-                    <div class="text-sm text-slate-600 font-medium">Pre-inspected component kits</div>
-                </div>
-            </div>
-        </section>
-
-        <!-- ============ SERVICES ============ -->
-        <section id="services" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 scroll-mt-24">
-            <div class="text-center max-w-2xl mx-auto mb-12 reveal">
-                <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-cyan-50 border border-cyan-200 text-brand-blue text-xs font-semibold uppercase tracking-wider mb-4">
-                    <i data-lucide="layers" class="w-3.5 h-3.5 text-brand-cyan"></i><span>What We Do</span>
-                </div>
-                <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 mb-3">Services for schools, teachers, women &amp; innovators</h2>
-                <p class="text-slate-600">Hands-on learning and building, shaped around who you are.</p>
-            </div>
-            <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-5">
-                <a href="services.html#training" class="reveal group relative rounded-3xl p-6 bg-white/90 border border-slate-200 hover:shadow-2xl transition-all overflow-hidden block">
-                    <div class="absolute -right-6 -top-6 w-28 h-28 rounded-full bg-gradient-to-br from-violet-500 to-indigo-600 opacity-20 group-hover:scale-150 transition-transform duration-500"></div>
-                    <div class="outline-num text-4xl font-black text-slate-300 mb-3">01</div>
-                    <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-violet-500 to-indigo-600 flex items-center justify-center text-white mb-4 shadow-md"><i data-lucide="graduation-cap" class="w-5 h-5"></i></div>
-                    <h3 class="text-lg font-bold text-slate-900 mb-1 leading-snug">Training</h3>
-                    <p class="text-sm text-slate-600 mb-4">Practical, project-first training in IoT, electronics and coding.</p>
-                    <span class="inline-flex items-center space-x-1 text-sm font-semibold text-brand-blue"><span>Learn more</span><i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i></span>
-                </a>
-                <a href="services.html#bootcamps" class="reveal group relative rounded-3xl p-6 bg-white/90 border border-slate-200 hover:shadow-2xl transition-all overflow-hidden block">
-                    <div class="absolute -right-6 -top-6 w-28 h-28 rounded-full bg-gradient-to-br from-cyan-400 to-sky-600 opacity-20 group-hover:scale-150 transition-transform duration-500"></div>
-                    <div class="outline-num text-4xl font-black text-slate-300 mb-3">02</div>
-                    <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-cyan-400 to-sky-600 flex items-center justify-center text-white mb-4 shadow-md"><i data-lucide="zap" class="w-5 h-5"></i></div>
-                    <h3 class="text-lg font-bold text-slate-900 mb-1 leading-snug">Bootcamps for School Kids</h3>
-                    <p class="text-sm text-slate-600 mb-4">One-day to week-long hands-on bootcamps for ages 4-16.</p>
-                    <span class="inline-flex items-center space-x-1 text-sm font-semibold text-brand-blue"><span>Learn more</span><i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i></span>
-                </a>
-                <a href="services.html#teachers" class="reveal group relative rounded-3xl p-6 bg-white/90 border border-slate-200 hover:shadow-2xl transition-all overflow-hidden block">
-                    <div class="absolute -right-6 -top-6 w-28 h-28 rounded-full bg-gradient-to-br from-emerald-400 to-teal-600 opacity-20 group-hover:scale-150 transition-transform duration-500"></div>
-                    <div class="outline-num text-4xl font-black text-slate-300 mb-3">03</div>
-                    <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-emerald-400 to-teal-600 flex items-center justify-center text-white mb-4 shadow-md"><i data-lucide="book-open-check" class="w-5 h-5"></i></div>
-                    <h3 class="text-lg font-bold text-slate-900 mb-1 leading-snug">Teacher Training</h3>
-                    <p class="text-sm text-slate-600 mb-4">Equip teachers to run IoT and electronics sessions with confidence.</p>
-                    <span class="inline-flex items-center space-x-1 text-sm font-semibold text-brand-blue"><span>Learn more</span><i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i></span>
-                </a>
-                <a href="services.html#womenpower" class="reveal group relative rounded-3xl p-6 bg-white/90 border border-slate-200 hover:shadow-2xl transition-all overflow-hidden block">
-                    <div class="absolute -right-6 -top-6 w-28 h-28 rounded-full bg-gradient-to-br from-pink-500 to-rose-600 opacity-20 group-hover:scale-150 transition-transform duration-500"></div>
-                    <div class="outline-num text-4xl font-black text-slate-300 mb-3">04</div>
-                    <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-pink-500 to-rose-600 flex items-center justify-center text-white mb-4 shadow-md"><i data-lucide="heart-handshake" class="w-5 h-5"></i></div>
-                    <h3 class="text-lg font-bold text-slate-900 mb-1 leading-snug">WomEnpower</h3>
-                    <p class="text-sm text-slate-600 mb-4">A platform empowering women through hands-on tech skills.</p>
-                    <span class="inline-flex items-center space-x-1 text-sm font-semibold text-brand-blue"><span>Learn more</span><i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i></span>
-                </a>
-                <a href="services.html#projects" class="reveal group relative rounded-3xl p-6 bg-white/90 border border-slate-200 hover:shadow-2xl transition-all overflow-hidden block">
-                    <div class="absolute -right-6 -top-6 w-28 h-28 rounded-full bg-gradient-to-br from-amber-400 to-orange-600 opacity-20 group-hover:scale-150 transition-transform duration-500"></div>
-                    <div class="outline-num text-4xl font-black text-slate-300 mb-3">05</div>
-                    <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-amber-400 to-orange-600 flex items-center justify-center text-white mb-4 shadow-md"><i data-lucide="circuit-board" class="w-5 h-5"></i></div>
-                    <h3 class="text-lg font-bold text-slate-900 mb-1 leading-snug">Projects &amp; Consultation</h3>
-                    <p class="text-sm text-slate-600 mb-4">Custom electronics builds and expert guidance for your ideas.</p>
-                    <span class="inline-flex items-center space-x-1 text-sm font-semibold text-brand-blue"><span>Learn more</span><i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i></span>
-                </a>
-            </div>
-            <div class="text-center mt-8"><a href="services.html" class="inline-flex items-center space-x-2 text-brand-blue font-semibold hover:underline"><span>See all services</span><i data-lucide="arrow-right" class="w-4 h-4"></i></a></div>
-        </section>
-
-        <!-- ============ PROGRAMS ============ -->
-        <section id="programs" class="bg-gradient-to-b from-slate-50/0 via-cyan-50/70 to-slate-50/0 py-24 scroll-mt-24">
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="text-center max-w-2xl mx-auto mb-12 reveal">
-                    <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-cyan-50 border border-cyan-200 text-brand-blue text-xs font-semibold uppercase tracking-wider mb-4">
-                        <i data-lucide="book-open" class="w-3.5 h-3.5 text-brand-cyan"></i><span>Programs for Kids</span>
-                    </div>
-                    <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 mb-3">Empowering kids to build the future today</h2>
-                    <p class="text-slate-600">From a one-day workshop to a full academic year, pick the program that fits.</p>
-                </div>
-                <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-                <a href="courses.html#bootcamp" class="reveal tilt group rounded-3xl overflow-hidden bg-white border border-slate-200 shadow-md hover:shadow-2xl block">
-                    <div class="relative h-36 bg-gradient-to-br from-cyan-400 to-sky-600 flex items-center justify-center overflow-hidden">
-                        <div class="absolute inset-0 dots"></div>
-                        <div class="absolute -bottom-10 -right-10 w-40 h-40 rounded-full bg-white/10"></div>
-                        <div class="floaty relative w-16 h-16 rounded-2xl bg-white/20 backdrop-blur-sm border border-white/40 flex items-center justify-center"><i data-lucide="zap" class="w-8 h-8 text-white"></i></div>
-                        <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-white/90 text-[10px] font-extrabold tracking-wider uppercase text-cyan-700">Ages 4-16</span>
-                    </div>
-                    <div class="p-5">
-                        <h3 class="text-lg font-bold text-slate-900 mb-1 leading-snug">IoT Discovery Bootcamp</h3>
-                        <p class="text-sm text-slate-600 mb-3">One-day workshops and week-long STEM camps. No experience needed.</p>
-                        <span class="inline-flex items-center space-x-1 text-sm font-semibold text-brand-blue"><span>View program</span><i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i></span>
-                    </div>
-                </a>
-                <a href="courses.html#afterschool" class="reveal tilt group rounded-3xl overflow-hidden bg-white border border-slate-200 shadow-md hover:shadow-2xl block">
-                    <div class="relative h-36 bg-gradient-to-br from-violet-500 to-indigo-600 flex items-center justify-center overflow-hidden">
-                        <div class="absolute inset-0 dots"></div>
-                        <div class="absolute -bottom-10 -right-10 w-40 h-40 rounded-full bg-white/10"></div>
-                        <div class="floaty relative w-16 h-16 rounded-2xl bg-white/20 backdrop-blur-sm border border-white/40 flex items-center justify-center"><i data-lucide="school" class="w-8 h-8 text-white"></i></div>
-                        <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-white/90 text-[10px] font-extrabold tracking-wider uppercase text-violet-700">School year</span>
-                    </div>
-                    <div class="p-5">
-                        <h3 class="text-lg font-bold text-slate-900 mb-1 leading-snug">IoT AfterSchool Program</h3>
-                        <p class="text-sm text-slate-600 mb-3">Weekly classes with rotating themes and an 8-level curriculum.</p>
-                        <span class="inline-flex items-center space-x-1 text-sm font-semibold text-brand-blue"><span>View program</span><i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i></span>
-                    </div>
-                </a>
-                <a href="courses.html#online" class="reveal tilt group rounded-3xl overflow-hidden bg-white border border-slate-200 shadow-md hover:shadow-2xl block">
-                    <div class="relative h-36 bg-gradient-to-br from-emerald-400 to-teal-600 flex items-center justify-center overflow-hidden">
-                        <div class="absolute inset-0 dots"></div>
-                        <div class="absolute -bottom-10 -right-10 w-40 h-40 rounded-full bg-white/10"></div>
-                        <div class="floaty relative w-16 h-16 rounded-2xl bg-white/20 backdrop-blur-sm border border-white/40 flex items-center justify-center"><i data-lucide="monitor-smartphone" class="w-8 h-8 text-white"></i></div>
-                        <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-white/90 text-[10px] font-extrabold tracking-wider uppercase text-emerald-700">Learn from home</span>
-                    </div>
-                    <div class="p-5">
-                        <h3 class="text-lg font-bold text-slate-900 mb-1 leading-snug">IoT HomeLab (Online)</h3>
-                        <p class="text-sm text-slate-600 mb-3">4 months with your own IoT kit and a live instructor.</p>
-                        <span class="inline-flex items-center space-x-1 text-sm font-semibold text-brand-blue"><span>View program</span><i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i></span>
-                    </div>
-                </a>
-                <a href="courses.html#annual" class="reveal tilt group rounded-3xl overflow-hidden bg-white border border-slate-200 shadow-md hover:shadow-2xl block">
-                    <div class="relative h-36 bg-gradient-to-br from-amber-400 to-orange-600 flex items-center justify-center overflow-hidden">
-                        <div class="absolute inset-0 dots"></div>
-                        <div class="absolute -bottom-10 -right-10 w-40 h-40 rounded-full bg-white/10"></div>
-                        <div class="floaty relative w-16 h-16 rounded-2xl bg-white/20 backdrop-blur-sm border border-white/40 flex items-center justify-center"><i data-lucide="trophy" class="w-8 h-8 text-white"></i></div>
-                        <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-white/90 text-[10px] font-extrabold tracking-wider uppercase text-amber-700">Flagship</span>
-                    </div>
-                    <div class="p-5">
-                        <h3 class="text-lg font-bold text-slate-900 mb-1 leading-snug">IoT &amp; Robotics Innovator Year</h3>
-                        <p class="text-sm text-slate-600 mb-3">A full academic year of autonomous bots, edge AI and a Science Expo.</p>
-                        <span class="inline-flex items-center space-x-1 text-sm font-semibold text-brand-blue"><span>View program</span><i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i></span>
-                    </div>
-                </a>
-                <a href="courses.html#birthday" class="reveal tilt group rounded-3xl overflow-hidden bg-white border border-slate-200 shadow-md hover:shadow-2xl block">
-                    <div class="relative h-36 bg-gradient-to-br from-pink-500 to-rose-600 flex items-center justify-center overflow-hidden">
-                        <div class="absolute inset-0 dots"></div>
-                        <div class="absolute -bottom-10 -right-10 w-40 h-40 rounded-full bg-white/10"></div>
-                        <div class="floaty relative w-16 h-16 rounded-2xl bg-white/20 backdrop-blur-sm border border-white/40 flex items-center justify-center"><i data-lucide="cake" class="w-8 h-8 text-white"></i></div>
-                        <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-white/90 text-[10px] font-extrabold tracking-wider uppercase text-pink-700">Parties</span>
-                    </div>
-                    <div class="p-5">
-                        <h3 class="text-lg font-bold text-slate-900 mb-1 leading-snug">Robo Battle Birthdays</h3>
-                        <p class="text-sm text-slate-600 mb-3">Kids build and battle robots. We bring everything, you bring the cake.</p>
-                        <span class="inline-flex items-center space-x-1 text-sm font-semibold text-brand-blue"><span>View program</span><i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i></span>
-                    </div>
-                </a>
-                <a href="courses.html#corporate" class="reveal tilt group rounded-3xl overflow-hidden bg-white border border-slate-200 shadow-md hover:shadow-2xl block">
-                    <div class="relative h-36 bg-gradient-to-br from-slate-700 to-slate-900 flex items-center justify-center overflow-hidden">
-                        <div class="absolute inset-0 dots"></div>
-                        <div class="absolute -bottom-10 -right-10 w-40 h-40 rounded-full bg-white/10"></div>
-                        <div class="floaty relative w-16 h-16 rounded-2xl bg-white/20 backdrop-blur-sm border border-white/40 flex items-center justify-center"><i data-lucide="building-2" class="w-8 h-8 text-white"></i></div>
-                        <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-white/90 text-[10px] font-extrabold tracking-wider uppercase text-slate-700">Teams</span>
-                    </div>
-                    <div class="p-5">
-                        <h3 class="text-lg font-bold text-slate-900 mb-1 leading-snug">Corporate Programs</h3>
-                        <p class="text-sm text-slate-600 mb-3">Team-building that actually builds something.</p>
-                        <span class="inline-flex items-center space-x-1 text-sm font-semibold text-brand-blue"><span>View program</span><i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i></span>
-                    </div>
-                </a>
-                </div>
-                <div class="text-center mt-10"><a href="courses.html" class="inline-flex items-center space-x-2 px-6 py-3 rounded-xl bg-brand-blue text-white font-semibold hover:bg-slate-900 transition-all shadow-lg shadow-brand-blue/25"><span>Explore All Programs</span><i data-lucide="arrow-right" class="w-4 h-4"></i></a></div>
-            </div>
-        </section>
-
-        <!-- ============ TRUST / TESTIMONIALS ============ -->
-        <section class="py-16 border-t border-slate-200/80">
-            <div class="max-w-7xl mx-auto px-4 text-center">
-                <h3 class="text-sm font-bold text-slate-500 uppercase tracking-widest mb-8">Trusted by Forward-Thinking Institutions</h3>
-                <div class="relative max-w-2xl mx-auto">
-                    <!-- Carousel Outer Window -->
-                    <div id="testimonialSlider" class="flex overflow-x-auto snap-x snap-mandatory scrollbar-none space-x-6 pb-4 scroll-smooth [scrollbar-width:none] [-ms-overflow-style:none]">
-
-                        <!-- School 1: Geeta High School -->
-                        <div class="snap-center shrink-0 w-full glass-card p-8 rounded-2xl glass-card-hover text-left shadow-sm">
-                            <div class="flex items-center space-x-4 mb-4">
-                                <div class="w-12 h-12 rounded-xl bg-cyan-50 border border-cyan-100 flex items-center justify-center shrink-0">
-                                    <i data-lucide="graduation-cap" class="w-6 h-6 text-brand-blue"></i>
-                                </div>
-                                <div>
-                                    <h4 class="text-xl font-bold text-slate-900">Geeta High School</h4>
-                                    <p class="text-sm text-slate-500">Temple Alwal, Hyderabad</p>
-                                </div>
-                            </div>
-                            <p class="text-slate-700 text-sm mb-4 leading-relaxed">"Successfully completed a 4-Day Immersive IoT Bootcamp, transitioning 45 students into active technology creators using Arduino and practical hardware kits."</p>
-                            <div class="flex items-center space-x-3 text-xs font-semibold text-brand-blue">
-                                <span class="px-2.5 py-1 rounded-md bg-cyan-50 border border-cyan-100">100+ Students Trained</span>
-                                <span>&bull;</span>
-                                <span class="px-2.5 py-1 rounded-md bg-cyan-50 border border-cyan-100">15 Team Kits</span>
-                            </div>
-                        </div>
-
-                        <!-- School 2: Prize High School -->
-                        <div class="snap-center shrink-0 w-full glass-card p-8 rounded-2xl glass-card-hover text-left shadow-sm">
-                            <div class="flex items-center space-x-4 mb-4">
-                                <div class="w-12 h-12 rounded-xl bg-cyan-50 border border-cyan-100 flex items-center justify-center shrink-0">
-                                    <i data-lucide="school" class="w-6 h-6 text-brand-blue"></i>
-                                </div>
-                                <div>
-                                    <h4 class="text-xl font-bold text-slate-900">Prize High School</h4>
-                                    <p class="text-sm text-slate-500">Yapral, Hyderabad</p>
-                                </div>
-                            </div>
-                            <p class="text-slate-700 text-sm mb-4 leading-relaxed">"Integrated the Synapse Robotics &amp; IoT Hub module into our Class VI&ndash;X STEM curriculum. Students built real-world smart automation prototypes for our annual science expo."</p>
-                            <div class="flex items-center space-x-3 text-xs font-semibold text-brand-blue">
-                                <span class="px-2.5 py-1 rounded-md bg-cyan-50 border border-cyan-100">350+ Students Trained</span>
-                                <span>&bull;</span>
-                                <span class="px-2.5 py-1 rounded-md bg-cyan-50 border border-cyan-100">20 Custom Kits</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Navigation Controls & Indicators -->
-                    <div class="flex items-center justify-center space-x-4 mt-6">
-                        <button id="sliderPrev" class="p-2 rounded-full glass-card hover:bg-white text-slate-700 transition shadow-sm border border-slate-200" aria-label="Previous Slide">
-                            <i data-lucide="chevron-left" class="w-5 h-5"></i>
-                        </button>
-                        <div class="flex space-x-2">
-                            <span id="dot0" class="w-2.5 h-2.5 rounded-full bg-brand-blue transition-all"></span>
-                            <span id="dot1" class="w-2.5 h-2.5 rounded-full bg-slate-300 transition-all"></span>
-                        </div>
-                        <button id="sliderNext" class="p-2 rounded-full glass-card hover:bg-white text-slate-700 transition shadow-sm border border-slate-200" aria-label="Next Slide">
-                            <i data-lucide="chevron-right" class="w-5 h-5"></i>
-                        </button>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- ============ ENQUIRY CTA ============ -->
-        <section id="enquire" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 scroll-mt-24">
-            <div class="reveal relative overflow-hidden rounded-3xl bg-slate-900 p-8 md:p-14 text-center">
-                <div class="absolute -top-20 -left-20 w-72 h-72 rounded-full bg-brand-cyan/30 blur-3xl"></div>
-                <div class="absolute -bottom-24 -right-16 w-80 h-80 rounded-full bg-brand-blue/40 blur-3xl"></div>
-                <i data-lucide="settings" class="absolute right-8 top-6 w-24 h-24 text-white/5 spin-slow"></i>
-                <div class="relative">
-                    <h2 class="text-3xl md:text-4xl font-extrabold text-white mb-3">Get in touch with our curriculum team</h2>
-                    <p class="text-slate-300 max-w-xl mx-auto mb-8">Request detailed syllabus brochures, program information or a custom consultation.</p>
-                    <div class="flex flex-wrap justify-center gap-3">
-                        <a href="contact.html" class="inline-flex items-center space-x-2 px-7 py-3.5 rounded-xl bg-gradient-to-r from-brand-blue to-brand-cyan text-white font-semibold shadow-lg shadow-brand-cyan/30 hover:scale-105 transition-transform"><span>Request Information &amp; Callback</span><i data-lucide="message-circle" class="w-4 h-4"></i></a>
-                        <a href="services.html" class="inline-flex items-center space-x-2 px-7 py-3.5 rounded-xl bg-white/10 border border-white/30 text-white font-semibold hover:bg-white/20 transition-all"><span>View Services</span></a>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <!-- Footer -->
-    <footer class="py-12 border-t border-slate-200 mt-auto relative z-10 bg-white/50 backdrop-blur-sm">
-        <div class="max-w-7xl mx-auto px-4 text-center">
-            <p class="text-slate-500 text-sm mb-4">&copy; 2026 EDUOSYNAPSE INFOTECH PVT LTD. All rights reserved.</p>
-            <div class="flex justify-center space-x-6">
-                <a href="#" class="text-slate-400 hover:text-brand-blue transition-colors"><i data-lucide="linkedin" class="w-5 h-5"></i></a>
-                <a href="#" class="text-slate-400 hover:text-brand-blue transition-colors"><i data-lucide="instagram" class="w-5 h-5"></i></a>
-                <a href="#" class="text-slate-400 hover:text-brand-blue transition-colors"><i data-lucide="youtube" class="w-5 h-5"></i></a>
-            </div>
-        </div>
-    </footer>
-
-    <script src="assets/js/main.js"></script>
-    <script src="assets/js/particle-canvas.js"></script>
-    <script>
-        lucide.createIcons();
-
-        // Reveal on scroll
-        (function () {
-            var els = document.querySelectorAll('.reveal');
-            if (!('IntersectionObserver' in window)) { els.forEach(function (e) { e.classList.add('in'); }); return; }
-            var io = new IntersectionObserver(function (entries) {
-                entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
-            }, { threshold: 0.12 });
-            els.forEach(function (e) { io.observe(e); });
-        })();
-    </script>
 </body>
-
 </html>
